@@ -1,6 +1,6 @@
-# Estrutura do atendimento
+# Acesso Chat
 
-Mapa público do atendimento. Não inclui conversas, contatos, anexos, senhas nem a instalação completa do Chatwoot.
+Atendimento em produção da Acesso Equipamentos, no WhatsApp e no site. Este repositório é só o mapa. Não inclui conversas, contatos, anexos, senhas nem a instalação completa do Chatwoot.
 
 ## Peças
 
